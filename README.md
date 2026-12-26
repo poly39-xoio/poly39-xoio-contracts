@@ -38,7 +38,7 @@ same transaction (no leftover allowance). A `RelayedPurchase(relayer, buyer, …
 ### How it works
 
 - Each round lasts **120 minutes** (90 min betting → 5 min draw buffer → 25 min distribution).
-- Players pick **5 numbers**; tickets are **2 USDT** each.
+- Players pick **5 numbers**; tickets are **3 USDT** each.
 - Winning numbers are generated from **Chainlink VRF v2.5** — cryptographically verifiable randomness, provable on-chain.
 - Prizes are distributed **automatically by the contract** to winners' wallets — no manual claims.
 - **0.5% management fee** per round.
@@ -48,14 +48,14 @@ same transaction (no leftover allowance). A `RelayedPurchase(relayer, buyer, …
 
 | Prize | Match | Share |
 |---|---|---|
-| 1st | 5/5 | 50% of prize pool |
-| 2nd | 4/5 | 8% of prize pool |
-| 3rd | 3/5 | Fixed 50 USDT |
-| 4th | 2/5 | Fixed 5 USDT |
+| 1st | 5/5 | 50% of remaining pool |
+| 2nd | 4/5 | 8% of remaining pool |
+| 3rd | 3/5 | Fixed 100 USDT (capped at 50% of pool) |
+| 4th | 2/5 | Fixed 6 USDT (capped at 30% of pool) |
 
 ### Verification
 
-Every draw emits a `DrawExecuted(roundId, uint256[5] winningNumbers)` event — anyone can verify the 5 winning numbers directly on [Polygonscan](https://polygonscan.com/address/0xb675247e5ab6fe44D0D7919944F3D4c6F118f5dD#events). Each VRF request and fulfillment is also recorded on-chain by the [Chainlink VRF Coordinator](https://polygonscan.com/address/0xec0Ed46f36576541C75739E915ADbCb3DE24bD77) — independently auditable.
+Every draw emits a `DrawExecuted(roundId, uint256[5] winningNumbers)` event — anyone can verify the 5 winning numbers directly on [Polygonscan](https://polygonscan.com/address/0x8b6d8e01e7c3f66e916ed70bba6da86eb0136222#events). Each VRF request and fulfillment is also recorded on-chain by the [Chainlink VRF Coordinator](https://polygonscan.com/address/0xec0Ed46f36576541C75739E915ADbCb3DE24bD77) — independently auditable.
 
 ## ⚡ XOIO — On-Chain Hash Game
 
