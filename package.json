@@ -1,0 +1,26 @@
+{
+  "name": "poly39-xoio-contracts",
+  "version": "1.0.0",
+  "description": "Decentralized lottery and instant hash-betting games running entirely on **Polygon** smart contracts. Fully open-source, verifiable, and auditable on-chain.",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/poly39-xoio/poly39-xoio-contracts.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/poly39-xoio/poly39-xoio-contracts/issues"
+  },
+  "homepage": "https://github.com/poly39-xoio/poly39-xoio-contracts#readme",
+  "devDependencies": {
+    "@chainlink/contracts": "^1.2.0",
+    "@openzeppelin/contracts": "^4.9.6",
+    "hardhat": "^2.29.1",
+    "solc": "^0.8.24"
+  }
+}
